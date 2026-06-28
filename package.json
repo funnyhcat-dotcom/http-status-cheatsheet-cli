@@ -1,0 +1,21 @@
+{
+  "name": "http-status-cheatsheet-cli",
+  "version": "0.1.0",
+  "description": "Search and explain HTTP status codes from the terminal.",
+  "type": "module",
+  "bin": {
+    "http-status-cheatsheet": "bin/http-status-cheatsheet.js",
+    "http-status": "bin/http-status-cheatsheet.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/http-status-cheatsheet.js --help && node bin/http-status-cheatsheet.js 404 && node bin/http-status-cheatsheet.js redirect --format json > /tmp/http-status-cheatsheet.json && node -e \"JSON.parse(require('fs').readFileSync('/tmp/http-status-cheatsheet.json','utf8'))\""
+  },
+  "keywords": ["http", "status", "cheatsheet", "cli", "api", "developer-tools", "web"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/http-status-cheatsheet-cli.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/http-status-cheatsheet-cli/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/http-status-cheatsheet-cli#readme"
+}
